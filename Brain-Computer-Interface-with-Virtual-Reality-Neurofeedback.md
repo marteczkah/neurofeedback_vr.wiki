@@ -1,0 +1,1 @@
+This project was developed as part of a Project Management in Software Development class at the Technical University of Munich in collaboration with Mentalab. The goal was to develop a virtual reality (VR) neurofeedback rehabilitation system for Parkinson'n patients in a form of a game. 
