@@ -44,6 +44,8 @@ We follow the classification algorithm presented in [1]. The acquired data is be
 
 ## Virtual Reality Gameplay
 
+The goal of this project was to present the neurofeedback in a form of a virtual reality (VR) gameplay. Neurofeedback rehabilitation requires multiple repeated sessions to develop mental strategies to cope with the disease symptoms. Thus, the rehabilitation system can keep the patient entertained for multiple sessions to maximize the rehabilitation outcome. 
+
 [![Everything Is AWESOME](https://img.youtube.com/vi/-mjZAxHM7jU/0.jpg
 )](https://www.youtube.com/watch?v=-mjZAxHM7jU "Everything Is AWESOME")
 
