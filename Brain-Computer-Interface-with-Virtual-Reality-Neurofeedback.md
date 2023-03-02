@@ -46,6 +46,12 @@ We follow the classification algorithm presented in [1]. The acquired data is be
 
 The goal of this project was to present the neurofeedback in a form of a virtual reality (VR) gameplay. Neurofeedback rehabilitation requires multiple repeated sessions to develop mental strategies to cope with the disease symptoms. Thus, the rehabilitation system can keep the patient entertained for multiple sessions to maximize the rehabilitation outcome. 
 
+### Gameplay Design
+
+The gameplay had to be design in a way such that the immersion of the user is maximized for a proper motion imagery motions and related to the states predicted by the classification algorithm. For this system, the imagery motion is left and right hand grasping. Thus, the gameplay was separated into two sections: left and right. The user interacts with objects in their left and right hand and each hand has an opponent assigned to it to score points for a reinforcement reaction. 
+
+[[https://github.com/marteczkah/neurofeedback_vr/blob/main/figures/game_sketch.png]]
+
 [![Everything Is AWESOME](https://img.youtube.com/vi/-mjZAxHM7jU/0.jpg
 )](https://www.youtube.com/watch?v=-mjZAxHM7jU "Everything Is AWESOME")
 
