@@ -31,6 +31,16 @@ ZeroMQ, an open-source universal messaging library, was used to implement the co
 
 ## Classification
 
+### Data Acquistino Protocol
+
+* 6 seconds for left hand imaginary grasping
+* 6 seconds for right hand imaginary grasping
+* 5 seconds resting state
+
+The data is acquired with eyes open. It should be as similar to trying to play the game as possible.
+
+### Classification Algorithm
+
 To show the neurofeedback back to the patient, it is necessary to classify the acquired EEG data. For this project, the neurofeedback is displayed in 3 states:
 * left
 * right
