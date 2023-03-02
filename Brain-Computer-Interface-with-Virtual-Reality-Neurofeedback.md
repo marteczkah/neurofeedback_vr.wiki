@@ -31,12 +31,24 @@ ZeroMQ, an open-source universal messaging library, was used to implement the co
 
 ## Classification
 
+To show the neurofeedback back to the patient, it is necessary to classify the acquired EEG data. For this project, the neurofeedback is displayed in 3 states:
+* left
+* right
+* rest.
+The left state corresponds to the user imaging the motion of grasping left hand and right state to the right hand. The resting state is when no motion is being imagined. 
+
+We follow the classification algorithm presented in [1]. The acquired data is being preprocessed and then fed into Common Spatial Pattern (CSP) algorithm for dimensionality reduction. The results of CSP are fed into Linear Discriminant Analysis for the final prediction of the state. Due to the time limitations of the project, we weren't able to find whether it transforming data from amplitude to frequency domain could improve the results. It is also unclear what filters could improve the accuracy of the classifier in our particular case.
+
 [[https://github.com/marteczkah/neurofeedback_vr/blob/main/figures/classification.png]]
 
 ## Virtual Reality Gameplay
 
 [![Everything Is AWESOME](https://img.youtube.com/vi/-mjZAxHM7jU/0.jpg
 )](https://www.youtube.com/watch?v=-mjZAxHM7jU "Everything Is AWESOME")
+
+## References
+
+[1] J. W. Choi, B. H. Kim, S. Huh, and S. Jo, “Observing actions through immersive virtual reality enhances motor imagery training,” IEEE Trans. Neural Syst. Rehabil. Eng., vol. 28, no. 7, pp. 1614–1622, 2020.
 
 
 
