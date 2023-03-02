@@ -35,6 +35,7 @@ To show the neurofeedback back to the patient, it is necessary to classify the a
 * left
 * right
 * rest.
+
 The left state corresponds to the user imaging the motion of grasping left hand and right state to the right hand. The resting state is when no motion is being imagined. 
 
 We follow the classification algorithm presented in [1]. The acquired data is being preprocessed and then fed into Common Spatial Pattern (CSP) algorithm for dimensionality reduction. The results of CSP are fed into Linear Discriminant Analysis for the final prediction of the state. Due to the time limitations of the project, we weren't able to find whether it transforming data from amplitude to frequency domain could improve the results. It is also unclear what filters could improve the accuracy of the classifier in our particular case.
